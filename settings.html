@@ -324,13 +324,13 @@ h1 span {
   <h1>ألبوم <span>تحف</span> ♡</h1>
 
   <p class="subtitle">
-    30 مكان صوره للقمر
+    25 مكان صوره للقمر
   </p>
 
   <div class="counter">
     <span>♡</span>
     <span id="loadedCount">0 صورة مضافة</span>
-    <span>من 30</span>
+    <span>من 25</span>
   </div>
 </header>
 
@@ -339,15 +339,15 @@ h1 span {
 </main>
 
 <footer class="footer">
-  <span>كل صورة ليها ابداع ♡</span><br>
-  ولسه فيه حاجات كتيررر
+  <span>كل صورة فيها تحفةةة ♡</span><br>
+  اجعلها من نصيبييي ياربب
 </footer>
 
 <!-- نافذة عرض الصور -->
 <div class="viewer" id="viewer" aria-hidden="true">
 
   <div class="viewer-top">
-    <span class="viewer-number" id="viewerNumber">الصورة 1 من 30</span>
+    <span class="viewer-number" id="viewerNumber">الصورة 1 من 25</span>
     <button class="control close" id="closeBtn"
       type="button" aria-label="إغلاق الصورة">×</button>
   </div>
@@ -387,8 +387,8 @@ h1 span {
   let currentIndex = 0;
   let touchStartX = 0;
 
-  // إنشاء 100 مكان للصورة تلقائيًا
-  for (let i = 1; i <= 30; i++) {
+  // إنشاء 25 مكان للصورة تلقائيًا
+  for (let i = 1; i <= 25; i++) {
     const card = document.createElement("button");
     card.type = "button";
     card.className = "photo-card";
@@ -474,7 +474,7 @@ h1 span {
     fullImage.src = photo.img.src;
     fullImage.alt = "صورة رقم " + photo.number;
     viewerNumber.textContent =
-      "الصورة " + photo.number + " من 30";
+      "الصورة " + photo.number + " من 25";
 
     viewer.classList.add("active");
     viewer.setAttribute("aria-hidden", "false");
